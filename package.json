@@ -1,0 +1,13 @@
+{
+  "name": "projeto_mario",
+  "version": "0.0.1",
+  "description": "Projeto proposto pela plataforma DIO no curso de NodeJS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Pablo-Or-Solotov",
+  "license": "ISC",
+  "type": "commonjs"
+}
